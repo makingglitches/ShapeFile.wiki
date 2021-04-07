@@ -2,16 +2,20 @@
 
 So, I'm going to write this in language that won't put a developer asleep.
 
-### ### FOCUS 
+### FOCUS 
 
-If you ever searched for shape file readers, you probably came up a tad bit dissapointed.
+If you ever searched for shape file readers, you probably came up a tad bit disappointed.
 Since I've been writing and rewriting this project forever, I took the annoyance out of that search.
 
 Ladies and gentleman allow me to introduce Loki The Great's shape file utilities library. (LOGSFUL) because we need an acronym !
 
-It slices, it dices, its tears apart a shapefile and prepares it for mssql integration in a single command !
+It slices, it dices, its tears apart a shapefile and prepares it for MSSQL integration in a single command !
 
-Seriously though it, works pretty well. 
+Seriously though, it works pretty well.
+
+In my fruitless search for simple parsers I found myself wondering in what the 40 years this spec has been around (plus some now since they deleted alot of time from history in america), "why in the name of oh so gentle f****g jesus has noone written a simple hierarchical parser ? I mean why am I finding these complicated projects that require more time to understand than just writing one's own f****g project ?"
+
+The answer ?....  I don't know. But here it is.  All it really needs at this point to be version 1.0 is a testable application for all the more obscure data types like PointM and PolylineM etc, to make sure the data is being read correctly and a few more WKT() serialization tidbits.  Oh and a way of detecting and configuring the the coordinate system / projection type from some secondary file, like the included xml files that are distributed by the [USGS](www.usgs.gov) along with their projects. Why do the feds have to suck so much ? I just want to love and believe in them :(. Anyway. 
 
 And I would appreciate if people would stop wasting my time in Fort Collins as I should not be stuck around said garbage here and the inhumanity at work in this place would cause Hitler's jaw to drop. I'm sick of having to rewrite my own goddamn code. These people seem to believe, like some kind of strange self deprecative cult, that rolling back time over and over by erasing records and works is somehow beneficial to this day some of these idiots will respond with the same brainwashed kneejerk response online and in person getting all strange and bat-eyed thinking they're getting away with murder, which they are, their own, hopefully.
 
