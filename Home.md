@@ -28,23 +28,23 @@ Download the source, add it to an VS solution.
 
 In the implementing source include a
 
-"using ShapeUtilities;"
+> using ShapeUtilities;
 
 Line at the beginning.
 
 Then simply use:
 
-Shapefile ashape = new ShapeFile("someshapefile.shp");
-ashape.Load();
+> Shapefile ashape = new ShapeFile("someshapefile.shp");
+> ashape.Load();
 
 and then traverse the Records property or ashape.
 
 eg
 
-foreach (RecordHeader brr in ashape.Records)
-{
-  // some code here
-}
+> foreach (RecordHeader brr in ashape.Records)
+> {
+>   // some code here
+> }
 
 All shape types are derived from BaseShapeRecord, which is included in the RecordHeader class as property "Record".
 
